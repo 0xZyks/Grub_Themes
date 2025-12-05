@@ -1,0 +1,108 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    theme.txt                                          :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: tsignori <tsignori@student.42perpignan.fr  +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2025/12/05 09:55:00 by tsignori          #+#    #+#              #
+#    Updated: 2025/12/05 10:33:18 by tsignori         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+# ======= GLOBAL SETTINGS =======
+
+desktop-color = "#1E2A35"      # ton navy blue
+# OU (mais pas les deux)
+# desktop-image = "background.png"
+
+title-font = "DejaVu Sans Mono 20"
+title-color = "#F0AA5A"
+title-text = ""
+
+# ======== PRINT ASCII FLUID ==========
+
++ label {
+	text = "========== GRUB By Fluid =========="
+	top = 3%
+	left = 50%
+	align = center
+	color = #F0AA5A
+}
+
+#1. ███████╗██╗     ██╗   ██╗██╗██████╗
+#2. ██╔════╝██║     ██║   ██║██║██╔══██╗
+#3. ████╗   ██║     ██║   ██║██║██║  ██║
+#4. ██╔═╝   ██║     ██║   ██║██║██║  ██║
+#5. ██║     ███████╗╚██████╔╝██║██████╔╝
+#6. ╚═╝     ╚══════╝ ╚═════╝ ╚═╝╚═════╝
+
++ label {
+	text = "███████╗██╗     ██╗   ██╗██╗██████╗ "
+		top = 6%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
++ label {
+	text = "██╔════╝██║     ██║   ██║██║██╔══██╗"
+		top = 10%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
++ label {
+	text = "████╗   ██║     ██║   ██║██║██║  ██║"
+		top = 14%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
++ label {
+	text = "██╔═╝   ██║     ██║   ██║██║██║  ██║"
+		top = 18%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
++ label {
+	text = "██║     ███████╗╚██████╔╝██║██████╔╝"
+		top = 22%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
++ label {
+	text = "╚═╝     ╚══════╝ ╚═════╝ ╚═╝╚═════╝"
+		top = 26%
+		left = 50%
+		align = "center"
+		color = "#F0AA5A"
+}
+
+# ======= BOOT MENU =======
+
++ boot_menu {
+    left = 15%
+    top = 40%
+    width = 70%
+    height = 50%
+
+    item_font = "DejaVu Sans Mono 18"
+    item_color = "#FFFFFF"
+    selected_item_color = "#F0AA5A"
+    item_icon = true
+}
+
++ label {
+  text = "Use ↑/↓ to navigate — Enter to boot"
+  top = 90%
+  left = 50%
+  color = "#888888"
+  align = "center"
+}
